@@ -1,0 +1,69 @@
+{
+  "repo": "avesta-in-lean",
+  "title": "Avesta in Lean",
+  "lib": "AvestaLean",
+  "site": "https://solarity-ai.github.io/avesta-in-lean/",
+  "lead": "The 238 stanzas of the Gathas, the oldest hymns of the Avesta, in the English of L. H. Mills (1887), merged from 2 scans of the book and pinned by hash, with facts that Lean 4 proves about the 5 Gathas, the 3 Zoroastrian calendars and the 12,000 years of the Bundahishn, and 42 cited readings side by side.",
+  "tradition": "Zoroastrianism",
+  "books": [
+    {
+      "id": "yasna",
+      "name": "Yasna",
+      "skip": [
+        "1-27",
+        "35-42",
+        "52"
+      ]
+    }
+  ],
+  "canon_text": "mills",
+  "texts": [
+    {
+      "id": "mills",
+      "name": "L. H. Mills, 1887 (English)",
+      "language": "en",
+      "license": "Public domain by age (printed 1887; the translator died in 1918)",
+      "source": "https://archive.org/details/zendavesta03darm"
+    }
+  ],
+  "schools": [
+    {
+      "id": "pahlavi",
+      "name": "Pahlavi commentaries"
+    },
+    {
+      "id": "parsi",
+      "name": "Parsi priests and scholars"
+    },
+    {
+      "id": "western-philology",
+      "name": "Western philology"
+    }
+  ],
+  "topics": [
+    "truth",
+    "choice",
+    "fire",
+    "purity",
+    "kingship",
+    "the-dead",
+    "end-of-time"
+  ],
+  "scripture_names": [
+    "Avesta",
+    "Gatha",
+    "Gathas",
+    "Yasna",
+    "Zarathustra",
+    "Zoroaster"
+  ],
+  "banned": [
+    "proves Zoroastrianism",
+    "disproves Zoroastrianism",
+    "Zarathustra was wrong",
+    "contradiction in the Gathas",
+    "contradictions in the Gathas",
+    "contradiction in the Avesta"
+  ],
+  "min_readings": 40
+}
