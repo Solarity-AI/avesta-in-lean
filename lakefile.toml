@@ -1,0 +1,12 @@
+name = "avesta-in-lean"
+defaultTargets = ["Scripture", "AvestaLean", "scripture"]
+
+[[lean_lib]]
+name = "Scripture"
+
+[[lean_lib]]
+name = "AvestaLean"
+
+[[lean_exe]]
+name = "scripture"
+root = "Main"
