@@ -12,7 +12,7 @@
   {"claim": "In all 3 calendars, every date and its day number name each other", "theorem": "AvestaLean.dates_match", "file": "AvestaLean/Calendars.lean"},
   {"claim": "The 9,000 years of conflict are periods 2, 3 and 4 of the 12,000", "theorem": "AvestaLean.nine_thousand", "file": "AvestaLean/Scheme.lean"},
   {"claim": "Cancer, Leo and Virgo fill period 2, so 6,000 years are over before Libra", "theorem": "AvestaLean.before_libra", "file": "AvestaLean/Scheme.lean"},
-  {"claim": "The pinned English text has 238 stanzas", "theorem": "AvestaLean.canon_verses", "file": "AvestaLean/generated/Texts.lean"},
+  {"claim": "The pinned English text has 238 stanzas", "theorem": "AvestaLean.textMills_count", "file": "AvestaLean/generated/Texts.lean"},
   {"claim": "Every stanza a reading cites exists, the 2 typed rules of 1 reading do not clash, and all 3 schools are present in each of the 7 topics", "theorem": "AvestaLean.topics_ok", "file": "AvestaLean/generated/Topics.lean"},
   {"claim": "The repo holds 42 readings", "theorem": "AvestaLean.reading_count", "file": "AvestaLean/generated/Topics.lean"}
  ],

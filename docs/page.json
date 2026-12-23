@@ -94,7 +94,7 @@
   },
   {
    "claim": "The pinned English text has 238 stanzas",
-   "theorem": "AvestaLean.canon_verses",
+   "theorem": "AvestaLean.textMills_count",
    "file": "AvestaLean/generated/Texts.lean"
   },
   {

@@ -21,7 +21,7 @@ Lean 4 checks every claim in the 1st table when `lake build` runs. Lean checks t
 | In all 3 calendars, every date and its day number name each other | `dates_match` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) | proven |
 | The 9,000 years of conflict are periods 2, 3 and 4 of the 12,000 | `nine_thousand` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) | proven |
 | Cancer, Leo and Virgo fill period 2, so 6,000 years are over before Libra | `before_libra` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) | proven |
-| The pinned English text has 238 stanzas | `canon_verses` | [AvestaLean/generated/Texts.lean](../AvestaLean/generated/Texts.lean) | proven |
+| The pinned English text has 238 stanzas | `textMills_count` | [AvestaLean/generated/Texts.lean](../AvestaLean/generated/Texts.lean) | proven |
 | Every stanza a reading cites exists, the 2 typed rules of 1 reading do not clash, and all 3 schools are present in each of the 7 topics | `topics_ok` | [AvestaLean/generated/Topics.lean](../AvestaLean/generated/Topics.lean) | proven |
 | The repo holds 42 readings | `reading_count` | [AvestaLean/generated/Topics.lean](../AvestaLean/generated/Topics.lean) | proven |
 

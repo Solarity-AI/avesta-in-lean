@@ -17,6 +17,6 @@ import AvestaLean
 #print axioms AvestaLean.dates_match
 #print axioms AvestaLean.nine_thousand
 #print axioms AvestaLean.before_libra
-#print axioms AvestaLean.canon_verses
+#print axioms AvestaLean.textMills_count
 #print axioms AvestaLean.topics_ok
 #print axioms AvestaLean.reading_count
