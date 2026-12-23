@@ -7,38 +7,38 @@ Lean 4 checks every claim in the 1st table when `lake build` runs. Lean checks t
 
 ## Proven
 
-| Claim | Theorem | File |
+| Claim | Theorem | File | State |
+| --- | --- | --- | --- |
+| The 17 hymns of the Gathas stand in 5 groups of 100, 66, 41, 22 and 9 stanzas, 238 together, counted from the pinned text | `five_gathas` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) | proven |
+| In every year, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar | `thirty_days_apart` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) | proven |
+| The 2 counts of the Bundahishn agree: 4 periods of 3,000 years and 12 millennia both make 12,000 years, and the millennium of Libra opens with period 3 in year 6,001 | `two_counts_agree` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) | proven |
+| The 5 groups hold every hymn of the pinned text, and each hymn once | `no_hymn_left` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) | proven |
+| Each Gatha has fewer stanzas than the one before it | `longest_first` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) | proven |
+| With the 3, 5, 4, 3 and 4 lines that scholars give for 1 stanza, the 238 stanzas make 896 lines | `lines_by_pattern` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) | proven |
+| The Fasli new year is 21 March of the Gregorian calendar in every year | `fasli_new_year` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) | proven |
+| The new years of 2026 come out as published: 16 July (Qadimi), 15 August (Shahanshahi) and 21 March (Fasli) | `new_years_2026` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) | proven |
+| 1,461 years without a leap day are as long as 1,460 Julian years: the new year has then gone once through all seasons of that calendar | `once_around` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) | proven |
+| In all 3 calendars, every date and its day number name each other | `dates_match` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) | proven |
+| The 9,000 years of conflict are periods 2, 3 and 4 of the 12,000 | `nine_thousand` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) | proven |
+| Cancer, Leo and Virgo fill period 2, so 6,000 years are over before Libra | `before_libra` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) | proven |
+| The pinned English text has 238 stanzas | `canon_verses` | [AvestaLean/generated/Texts.lean](../AvestaLean/generated/Texts.lean) | proven |
+| Every stanza a reading cites exists, every reading's rules can be followed together, and all 3 schools are present in each of the 7 topics | `topics_ok` | [AvestaLean/generated/Topics.lean](../AvestaLean/generated/Topics.lean) | proven |
+| The repo holds 42 readings | `reading_count` | [AvestaLean/generated/Topics.lean](../AvestaLean/generated/Topics.lean) | proven |
+
+## Not proven yet
+
+| Claim | Why | State |
 | --- | --- | --- |
-| The 17 hymns of the Gathas stand in 5 groups of 100, 66, 41, 22 and 9 stanzas, 238 together, counted from the pinned text | `five_gathas` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) |
-| In every year, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar | `thirty_days_apart` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) |
-| The 2 counts of the Bundahishn agree: 4 periods of 3,000 years and 12 millennia both make 12,000 years, and the millennium of Libra opens with period 3 in year 6,001 | `two_counts_agree` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) |
-| The 5 groups hold every hymn of the pinned text, and each hymn once | `no_hymn_left` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) |
-| Each Gatha has fewer stanzas than the one before it | `longest_first` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) |
-| With the 3, 5, 4, 3 and 4 lines that scholars give for 1 stanza, the 238 stanzas make 896 lines | `lines_by_pattern` | [AvestaLean/Gathas.lean](../AvestaLean/Gathas.lean) |
-| The Fasli new year is 21 March of the Gregorian calendar in every year | `fasli_new_year` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) |
-| The new years of 2026 come out as published: 16 July (Qadimi), 15 August (Shahanshahi) and 21 March (Fasli) | `new_years_2026` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) |
-| 1,461 years without a leap day are as long as 1,460 Julian years: the new year has then gone once through all seasons of that calendar | `once_around` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) |
-| In all 3 calendars, every date and its day number name each other | `dates_match` | [AvestaLean/Calendars.lean](../AvestaLean/Calendars.lean) |
-| The 9,000 years of conflict are periods 2, 3 and 4 of the 12,000 | `nine_thousand` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) |
-| Cancer, Leo and Virgo fill period 2, so 6,000 years are over before Libra | `before_libra` | [AvestaLean/Scheme.lean](../AvestaLean/Scheme.lean) |
-| The pinned English text has 238 stanzas | `canon_verses` | [AvestaLean/generated/Texts.lean](../AvestaLean/generated/Texts.lean) |
-| Every stanza a reading cites exists, every reading's rules can be followed together, and all 3 schools are present in each of the 7 topics | `topics_ok` | [AvestaLean/generated/Topics.lean](../AvestaLean/generated/Topics.lean) |
-| The repo holds 42 readings | `reading_count` | [AvestaLean/generated/Topics.lean](../AvestaLean/generated/Topics.lean) |
-
-## Not proven
-
-| Not proven | Why |
-| --- | --- |
-| Which school reads the text rightly | Readings are shown side by side, with no verdict |
-| That the Avestan stanzas fit their line pattern | It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give |
-| That the 5 groups are the right division | The groups are the traditional ones; Lean counts what stands in them |
-| That the pinned English is free of scanning errors | It was merged from the scans of 2 prints; data/SOURCES.md says how |
-| Which of the 3 calendars is the right one | Communities keep different calendars; Lean checks the rule of each |
-| Which day of the season the ancient calendar began on | The rules here are the ones in use today, carried back without change |
-| That the Bundahishn names all 12 millennia | Chapter 34 names 6 of them, Cancer to Sagittarius; the other 6 are filled in from the order of the signs in chapter 2 |
-| That the world lasts 12,000 years | Lean adds up the numbers of the book, not the history of the world |
-| That Zarathustra composed the hymns, or when he lived | Lean checks the pinned edition, not the past |
-| That a paraphrase matches its source | Lean cannot read the source; each reading links to it and waits for a 2nd reader |
+| Which school reads the text rightly | Readings are shown side by side, with no verdict | not proven |
+| That the Avestan stanzas fit their line pattern | It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give | not proven |
+| That the 5 groups are the right division | The groups are the traditional ones; Lean counts what stands in them | not proven |
+| That the pinned English is free of scanning errors | It was merged from the scans of 2 prints; data/SOURCES.md says how | not proven |
+| Which of the 3 calendars is the right one | Communities keep different calendars; Lean checks the rule of each | not proven |
+| Which day of the season the ancient calendar began on | The rules here are the ones in use today, carried back without change | not proven |
+| That the Bundahishn names all 12 millennia | Chapter 34 names 6 of them, Cancer to Sagittarius; the other 6 are filled in from the order of the signs in chapter 2 | not proven |
+| That the world lasts 12,000 years | Lean adds up the numbers of the book, not the history of the world | not proven |
+| That Zarathustra composed the hymns, or when he lived | Lean checks the pinned edition, not the past | not proven |
+| That a paraphrase matches its source | Lean cannot read the source; each reading links to it and waits for a 2nd reader | not proven |
 
 ## How to check it yourself
 
