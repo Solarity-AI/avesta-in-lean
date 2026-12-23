@@ -2,7 +2,7 @@
 
 # Avesta in Lean
 
-**Live site: https://solarity-ai.github.io/avesta-in-lean/**
+**Live demo:** https://solarity-ai.github.io/avesta-in-lean/
 
 The 238 stanzas of the Gathas, the oldest hymns of the Avesta, in the English of L. H. Mills (1887), merged from 2 scans of the book and pinned by hash, with facts that Lean 4 (a proof language in which a machine checks every step) proves about the 5 Gathas, the 3 Zoroastrian calendars and the 12,000 years of the Bundahishn. Beside them, 42 cited readings from Pahlavi commentaries, Parsi priests and scholars, and Western philology on 7 topics.
 
@@ -29,24 +29,24 @@ It builds the proofs and runs every check. `bash start.sh --serve` also shows th
 ## What is proven, and what is not
 
 <!-- claims:start -->
-| Claim | Theorem | File |
-| --- | --- | --- |
-| The 17 hymns of the Gathas stand in 5 groups of 100, 66, 41, 22 and 9 stanzas, 238 together, counted from the pinned text | `five_gathas` | [AvestaLean/Gathas.lean](AvestaLean/Gathas.lean) |
-| In every year, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar | `thirty_days_apart` | [AvestaLean/Calendars.lean](AvestaLean/Calendars.lean) |
-| The 2 counts of the Bundahishn agree: 4 periods of 3,000 years and 12 millennia both make 12,000 years, and the millennium of Libra opens with period 3 in year 6,001 | `two_counts_agree` | [AvestaLean/Scheme.lean](AvestaLean/Scheme.lean) |
+| Claim | Theorem | File | State |
+| --- | --- | --- | --- |
+| The 17 hymns of the Gathas stand in 5 groups of 100, 66, 41, 22 and 9 stanzas, 238 together, counted from the pinned text | `five_gathas` | [AvestaLean/Gathas.lean](AvestaLean/Gathas.lean) | proven |
+| In every year, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar | `thirty_days_apart` | [AvestaLean/Calendars.lean](AvestaLean/Calendars.lean) | proven |
+| The 2 counts of the Bundahishn agree: 4 periods of 3,000 years and 12 millennia both make 12,000 years, and the millennium of Libra opens with period 3 in year 6,001 | `two_counts_agree` | [AvestaLean/Scheme.lean](AvestaLean/Scheme.lean) | proven |
 
-| Not proven | Why |
-| --- | --- |
-| Which school reads the text rightly | Readings are shown side by side, with no verdict |
-| That the Avestan stanzas fit their line pattern | It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give |
-| That the 5 groups are the right division | The groups are the traditional ones; Lean counts what stands in them |
-| That the pinned English is free of scanning errors | It was merged from the scans of 2 prints; data/SOURCES.md says how |
-| Which of the 3 calendars is the right one | Communities keep different calendars; Lean checks the rule of each |
-| Which day of the season the ancient calendar began on | The rules here are the ones in use today, carried back without change |
-| That the Bundahishn names all 12 millennia | Chapter 34 names 6 of them, Cancer to Sagittarius; the other 6 are filled in from the order of the signs in chapter 2 |
-| That the world lasts 12,000 years | Lean adds up the numbers of the book, not the history of the world |
-| That Zarathustra composed the hymns, or when he lived | Lean checks the pinned edition, not the past |
-| That a paraphrase matches its source | Lean cannot read the source; each reading links to it and waits for a 2nd reader |
+| Claim | Why | State |
+| --- | --- | --- |
+| Which school reads the text rightly | Readings are shown side by side, with no verdict | not proven |
+| That the Avestan stanzas fit their line pattern | It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give | not proven |
+| That the 5 groups are the right division | The groups are the traditional ones; Lean counts what stands in them | not proven |
+| That the pinned English is free of scanning errors | It was merged from the scans of 2 prints; data/SOURCES.md says how | not proven |
+| Which of the 3 calendars is the right one | Communities keep different calendars; Lean checks the rule of each | not proven |
+| Which day of the season the ancient calendar began on | The rules here are the ones in use today, carried back without change | not proven |
+| That the Bundahishn names all 12 millennia | Chapter 34 names 6 of them, Cancer to Sagittarius; the other 6 are filled in from the order of the signs in chapter 2 | not proven |
+| That the world lasts 12,000 years | Lean adds up the numbers of the book, not the history of the world | not proven |
+| That Zarathustra composed the hymns, or when he lived | Lean checks the pinned edition, not the past | not proven |
+| That a paraphrase matches its source | Lean cannot read the source; each reading links to it and waits for a 2nd reader | not proven |
 
 All 15 claims with their proofs: [docs/what-is-proven.md](docs/what-is-proven.md).
 <!-- claims:end -->
