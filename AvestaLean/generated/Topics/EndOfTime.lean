@@ -19,7 +19,7 @@ def readings : List Reading := [
     claim := "The Bundahishn teaches that at the end all people pass through a river of melted metal and become pure. To the righteous it feels like warm milk, to the wicked like melted metal, and afterwards families and friends meet again in affection.",
     rules := [], check := .open },
   { id := "parsi-dhalla-cycle-of-the-world-completed", verses := [⟨0, 43, 5⟩, ⟨0, 43, 6⟩, ⟨0, 51, 6⟩], school := 1,
-    scholar := "Maneckji Nusservanji Dhalla", work := "History of Zoroastrianism, Oxford University Press, New York, 1938", locator := "Chapter XII, The Renovation, opening paragraph",
+    scholar := "Maneckji Nusservanji Dhalla", work := "History of Zoroastrianism, Oxford University Press, New York, 1938", locator := "Chapter XII, The Final Dispensation, section The end of the world, p. 108",
     url := "https://www.avesta.org/dhalla/history2.htm",
     claim := "Dhalla explains that these stanzas look to a time when the world reaches its goal and its cycle is complete. Ahura Mazda then comes with his Holy Spirit, the Kingdom and the Good Mind to finish what he planned at the start of creation.",
     rules := [], check := .open },
@@ -29,19 +29,19 @@ def readings : List Reading := [
     claim := "Bharucha teaches that the fate of souls lasts until the renovation, when the last Saoshyant completes the cleansing of the world from the work of Angra Mainyu. The dead then rise and a new cycle begins that is free from evil.",
     rules := [], check := .open },
   { id := "western-philology-haug-phrase-later-used-for-resurrection", verses := [⟨0, 30, 9⟩], school := 2,
-    scholar := "Martin Haug", work := "Essays on the Sacred Language, Writings, and Religion of the Parsis, ed. E. W. West, Kegan Paul, Trench, Truebner, London, 1907", locator := "Essay IV, Zarathushtra's theology, pp. 311-312",
+    scholar := "Martin Haug", work := "Essays on the Sacred Language, Writings, and Religion of the Parsis, ed. E. W. West, Kegan Paul, Trench, Truebner, London, 1907", locator := "Essay IV, Zarathushtra's theology, pp. 311-313",
     url := "https://archive.org/download/cu31924023157104/cu31924023157104_djvu.txt",
-    claim := "Haug notes that the Gathas make no particular statement about the resurrection of the dead. He points to the phrase in this stanza about making the life last, which later writings used for the time of the resurrection and the restoring of life.",
+    claim := "Haug notes that the Gathas make no particular statement about the resurrection of the dead. He points to the phrase in this stanza about making the life last, which later writings used for the time of the resurrection and the restoring of life. He still holds that the belief is truly Zoroastrian and grew out of the words of Zarathushtra himself.",
     rules := [], check := .open },
   { id := "western-philology-moulton-evil-not-annihilated", verses := [⟨0, 30, 4⟩, ⟨0, 51, 9⟩], school := 2,
     scholar := "James Hope Moulton", work := "Early Zoroastrianism (Hibbert Lectures), Williams and Norgate, London, 1913", locator := "Lecture V, The Last Things, p. 157",
     url := "https://archive.org/download/earlyzoroastrian00mouluoft/earlyzoroastrian00mouluoft_djvu.txt",
-    claim := "Moulton holds that Zarathushtra himself did not have in view that evil and evil beings would be destroyed at the end. The picture of all passing through the molten metal, with Ahriman consumed, he gives to later apocalyptic writers.",
+    claim := "Moulton holds that Zarathushtra himself did not have in view that evil and evil beings would be destroyed at the end. The picture of the righteous passing unharmed through the molten metal, with Ahriman and his own consumed, he gives to later apocalyptic writers.",
     rules := [], check := .open }]
 
 def tensions : List Tension := [
   ⟨"end-of-time-all-made-pure", 1, 5, "The Bundahishn has all people made pure in the melted metal, while Moulton finds no end of evil and evil beings in the thought of the Gathas.", [], .open⟩,
-  ⟨"end-of-time-resurrection-in-the-gathas", 3, 4, "Bharucha teaches a rising of the dead at the renovation, while Haug says the Gathas do not state it and only use a phrase later tied to it.", [], .open⟩]
+  ⟨"end-of-time-resurrection-in-the-gathas", 3, 4, "Bharucha teaches a rising of the dead at the renovation, while Haug finds no direct statement of it in the Gathas, only words that he says it grew from.", [], .open⟩]
 
 def topic : Topic where
   id := "end-of-time"
@@ -51,7 +51,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 3 schools is present. -/
 theorem topic_ok : topic.ok canon 3 = true := by decide +kernel
 

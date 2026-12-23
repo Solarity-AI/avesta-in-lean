@@ -10,12 +10,12 @@ import Scripture.Calendar.Print
 namespace AvestaLean
 open Scripture Scripture.Calendar
 
-/-- **30 days apart, in every year**: a date of the Shahanshahi calendar falls exactly 30 days after the same date of the
-    Qadimi calendar. -/
+/-- **30 days apart, in every year from year 1 on**: by the rules in use today, a date of the Shahanshahi calendar
+    falls exactly 30 days after the same date of the Qadimi calendar. -/
 theorem thirty_days_apart (year month day : Nat) (h : 1 ≤ year) :
     shahanshahi.toDay ⟨year, month, day⟩ = qadimi.toDay ⟨year, month, day⟩ + 30 := shahanshahi_offset _ h
 
-/-- The Fasli new year is 21 March of the Gregorian calendar in every year. -/
+/-- By the rule in use today, the Fasli new year is 21 March of the Gregorian calendar in every year. -/
 theorem fasli_new_year (year : Nat) : fasli.toDay ⟨year, 1, 1⟩ = gregorian.toDay ⟨year + 630, 3, 21⟩ := by
   simp only [Cal.toDay, fasli, gregorian, romanMonths, zoroastrianMonths, before]
   cases Gregorian.leap (year + 630) <;> simp

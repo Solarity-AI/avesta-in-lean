@@ -22,9 +22,9 @@ It builds the proofs and runs every check. `bash start.sh --serve` also shows th
 
 1. **The 5 Gathas.** The 17 hymns stand in 5 groups of 100, 66, 41, 22 and 9 stanzas, 238 together, counted from the pinned text. [Gathas.lean](AvestaLean/Gathas.lean)
 
-2. **30 days apart.** In every year, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar. The new years of 2026 come out as published. [Calendars.lean](AvestaLean/Calendars.lean)
+2. **30 days apart.** By the rules in use today, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar, in every year from year 1 on. The new years of 2026 come out as published. [Calendars.lean](AvestaLean/Calendars.lean)
 
-3. **12,000 years.** The Bundahishn counts the time of the world in 2 ways, in 4 periods and in 12 millennia. Both make 12,000 years, and both put the start of the struggle in year 6,001. [Scheme.lean](AvestaLean/Scheme.lean)
+3. **12,000 years.** The Bundahishn counts the time of the world in 2 ways, in 4 periods and in 12 millennia. Both make 12,000 years, and the millennium of Libra opens with period 3 in year 6,001. [Scheme.lean](AvestaLean/Scheme.lean)
 
 ## What is proven, and what is not
 
@@ -32,15 +32,15 @@ It builds the proofs and runs every check. `bash start.sh --serve` also shows th
 | Claim | Theorem | File | State |
 | --- | --- | --- | --- |
 | The 17 hymns of the Gathas stand in 5 groups of 100, 66, 41, 22 and 9 stanzas, 238 together, counted from the pinned text | `five_gathas` | [AvestaLean/Gathas.lean](AvestaLean/Gathas.lean) | proven |
-| In every year, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar | `thirty_days_apart` | [AvestaLean/Calendars.lean](AvestaLean/Calendars.lean) | proven |
+| By the rules in use today, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar, in every year from year 1 on | `thirty_days_apart` | [AvestaLean/Calendars.lean](AvestaLean/Calendars.lean) | proven |
 | The 2 counts of the Bundahishn agree: 4 periods of 3,000 years and 12 millennia both make 12,000 years, and the millennium of Libra opens with period 3 in year 6,001 | `two_counts_agree` | [AvestaLean/Scheme.lean](AvestaLean/Scheme.lean) | proven |
 
 | Claim | Why | State |
 | --- | --- | --- |
 | Which school reads the text rightly | Readings are shown side by side, with no verdict | not proven |
-| That the Avestan stanzas fit their line pattern | It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give | not proven |
+| That the Avestan stanzas fit their line pattern | It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give, and the page they come from counts 897 lines in all, not 896 | not proven |
 | That the 5 groups are the right division | The groups are the traditional ones; Lean counts what stands in them | not proven |
-| That the pinned English is free of scanning errors | It was merged from the scans of 2 prints; data/SOURCES.md says how | not proven |
+| That the pinned English is free of scanning errors | It was merged from the scans of 2 prints; data/SOURCES.md says how, and names the 5 stray signs and 4 lost marks found so far | not proven |
 | Which of the 3 calendars is the right one | Communities keep different calendars; Lean checks the rule of each | not proven |
 | Which day of the season the ancient calendar began on | The rules here are the ones in use today, carried back without change | not proven |
 | That the Bundahishn names all 12 millennia | Chapter 34 names 6 of them, Cancer to Sagittarius; the other 6 are filled in from the order of the signs in chapter 2 | not proven |

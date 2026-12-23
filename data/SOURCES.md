@@ -14,6 +14,20 @@ How the text was made:
 
 - `python3 data/fetch.py` downloads both scans and measures the text against them: 15,227 of its 15,624 runs of 3 words stand in at least 1 scan. The rest are the places that were corrected or where words were split.
 
+- Known faults of the copy, found by comparing 21 stanzas with pictures of the print and by searching the rest for stray signs. The pinned text keeps them:
+
+| Stanza | The pinned text has | The print has |
+| --- | --- | --- |
+| 30:6 | choice:i, since | choice, since (page 31) |
+| 48:4 | struggle a; for | struggle; for (page 155) |
+| 49:2 | for that i Bendva's | for that Bendva's (pages 162 and 163) |
+| 51:5 | con-trolling | controlling (page 180) |
+| 51:11 | assembly", it is | assembly, it is (page 182) |
+| 33:1 | the Kine and named | the Kine, and named (page 72) |
+| 33:4 | arrogance and that | arrogance, and that (page 73) |
+| 44:5 | the darkness Who | the darkness? Who (page 114) |
+| 48:5 | be given and may | be given, and may (page 156) |
+
 - Stanzas 49:10 and 49:11 were read from a picture of page 167, because the merge had cut them off with the footnotes.
 
 - Names whose italic letters came out garbled are set in plain letters, such as Zarathustra, Vistaspa and Frashaostra. Accents, page heads and footnotes are left out.
@@ -34,7 +48,7 @@ No Avestan text that this repo may republish was found on 2026-12-21, so the Eng
 | --- | --- |
 | [TITUS](https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest.htm) | It may not be republished without written permission |
 | [Wikisource, Avesta/Yasna](https://wikisource.org/wiki/Avesta/Yasna) | It names a free license, but its wording matches TITUS down to stray footnote numbers |
-| [Corpus Avesticum Berolinense](https://cab.geschkult.fu-berlin.de/exist/apps/cab/pages/misc/disclaimer.html) | Non-commercial use only (CC BY-NC-SA 4.0) |
+| [Corpus Avesticum Berolinense](https://cab.geschkult.fu-berlin.de/exist/apps/cab/pages/misc/disclaimer.html) ([archived copy](https://web.archive.org/web/20260117121307/https://cab.geschkult.fu-berlin.de/exist/apps/cab/pages/misc/disclaimer.html)) | Non-commercial use only (CC BY-NC-SA 4.0), as read on 2026-12-21. On 2026-12-22 the page did not open; the archived copy names no license and says that current copyright law applies |
 | [UD_Avestan-Old](https://github.com/UniversalDependencies/UD_Avestan-Old), chapters 28 and 29 | Its own license is free, but it takes its text from the Berlin corpus above |
 | [Geldner's edition, 1886 to 1896](https://archive.org/details/avestasacredbook03geld_269) | Free by age, but only pictures of pages in Avestan script; it would have to be typed |
 
@@ -42,8 +56,8 @@ No Avestan text that this repo may republish was found on 2026-12-21, so the Eng
 
 | Numbers | Taken from |
 | --- | --- |
-| The 5 groups, and the lines and syllables of a stanza | [Gathas, Wikipedia](https://en.wikipedia.org/wiki/Gathas) |
-| The rules of the 3 calendars and their new years | [avesta.org](https://www.avesta.org/zcal.html), [Zoroastrian calendar, Wikipedia](https://en.wikipedia.org/wiki/Zoroastrian_calendar), [Office Holidays](https://www.officeholidays.com/holidays/india/parsi-new-year) for 15 August 2026, [RE:ONLINE](https://www.reonline.org.uk/festivals-calendar/navroze-no-ruz-2/) for 16 July 2026 (listed there as Kadmi, another name of Qadimi; the words beside it describe the Shahanshahi new year) |
+| The 5 groups, and the lines and syllables of a stanza | [Gathas, Wikipedia](https://en.wikipedia.org/wiki/Gathas). It counts 897 lines in all; its own pattern makes 896 |
+| The rules of the 3 calendars and their new years | [avesta.org](https://www.avesta.org/zcal.html), [Zoroastrian calendar, Wikipedia](https://en.wikipedia.org/wiki/Zoroastrian_calendar), [Office Holidays](https://www.officeholidays.com/holidays/india/parsi-new-year) for 15 August 2026, [RE:ONLINE](https://www.reonline.org.uk/festivals-calendar/navroze-no-ruz-2/) for 16 July 2026 (listed there as Kadmi, another name of Qadimi; the same page also lists 15 August as Kadmi, and the words beside it describe the Shahanshahi new year) |
 | The 12,000 years and the order of the signs | [Bundahishn](https://www.avesta.org/mp/bundahis.html), translated by E. W. West, Sacred Books of the East 5, 1880, chapters 1, 2, 3 and 34 |
 
 Readings are our own paraphrases; each names its source and links to it in `data/readings/`.
