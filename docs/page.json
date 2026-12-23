@@ -36,7 +36,7 @@
    "headline": true
   },
   {
-   "claim": "In every year, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar",
+   "claim": "By the rules in use today, a date of the Shahanshahi calendar falls exactly 30 days after the same date of the Qadimi calendar, in every year from year 1 on",
    "theorem": "AvestaLean.thirty_days_apart",
    "file": "AvestaLean/Calendars.lean",
    "headline": true
@@ -63,7 +63,7 @@
    "file": "AvestaLean/Gathas.lean"
   },
   {
-   "claim": "The Fasli new year is 21 March of the Gregorian calendar in every year",
+   "claim": "By the rule in use today, the Fasli new year is 21 March of the Gregorian calendar in every year",
    "theorem": "AvestaLean.fasli_new_year",
    "file": "AvestaLean/Calendars.lean"
   },
@@ -98,7 +98,7 @@
    "file": "AvestaLean/generated/Texts.lean"
   },
   {
-   "claim": "Every stanza a reading cites exists, every reading's rules can be followed together, and all 3 schools are present in each of the 7 topics",
+   "claim": "Every stanza a reading cites exists, the 2 typed rules of 1 reading do not clash, and all 3 schools are present in each of the 7 topics",
    "theorem": "AvestaLean.topics_ok",
    "file": "AvestaLean/generated/Topics.lean"
   },
@@ -115,7 +115,7 @@
   },
   {
    "claim": "That the Avestan stanzas fit their line pattern",
-   "why": "It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give"
+   "why": "It needs the Avestan text, and none with a free license was found; the lines and syllables are the numbers scholars give, and the page they come from counts 897 lines in all, not 896"
   },
   {
    "claim": "That the 5 groups are the right division",
@@ -123,7 +123,7 @@
   },
   {
    "claim": "That the pinned English is free of scanning errors",
-   "why": "It was merged from the scans of 2 prints; data/SOURCES.md says how"
+   "why": "It was merged from the scans of 2 prints; data/SOURCES.md says how, and names the 5 stray signs and 4 lost marks found so far"
   },
   {
    "claim": "Which of the 3 calendars is the right one",

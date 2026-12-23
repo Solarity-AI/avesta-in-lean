@@ -17,7 +17,7 @@ def hymnRange (hs : List Nat) : String :=
 def gathaTable : Table where
   id := "gathas"
   title := "The 5 Gathas"
-  note := "Lean counts the stanzas of the pinned text. Lines and syllables are the pattern that scholars describe for the Avestan; this repo does not check them, because no Avestan text with a free license was found."
+  note := "Lean counts the stanzas of the pinned text. Lines and syllables are the pattern that scholars describe for the Avestan; this repo does not check them, because no Avestan text with a free license was found. The page the pattern comes from counts 897 lines in all, 1 more than the pattern makes."
   columns := ["Gatha", "Yasna", "Stanzas", "Lines in 1 stanza", "Syllables in 1 line"]
   rows := gathas.map (fun g => [g.name, hymnRange g.hymns, toString g.count, toString g.lines, g.meter])
     ++ [["Together", s!"{(gathas.flatMap (·.hymns)).length} hymns", toString (gathas.map Gatha.count).sum, s!"{(gathas.map fun g => g.count * g.lines).sum} lines in all", "4 patterns"]]
@@ -25,7 +25,7 @@ def gathaTable : Table where
 def calendarTable : Table where
   id := "new-years"
   title := "New year in the 3 calendars"
-  note := "Shahanshahi and Qadimi have no leap day, so their new year moves 1 day earlier after each 29 February. They stay exactly 30 days apart. Fasli keeps its new year on 21 March."
+  note := "Shahanshahi and Qadimi have no leap day, so their new year moves 1 day earlier after each 29 February. By these rules they stay exactly 30 days apart. Fasli keeps its new year on 21 March."
   columns := ["Year", "Fasli", "Qadimi", "Shahanshahi"]
   rows := newYears
 

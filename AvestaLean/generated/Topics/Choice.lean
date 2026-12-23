@@ -31,7 +31,7 @@ def readings : List Reading := [
   { id := "western-philology-haug-two-causes-in-one-god", verses := [⟨0, 30, 3⟩, ⟨0, 45, 2⟩], school := 2,
     scholar := "Martin Haug", work := "Essays on the Sacred Language, Writings, and Religion of the Parsis, ed. E. W. West, Kegan Paul, Trench, Truebner, London, 1907", locator := "Essay IV, Zarathushtra's theology, section 2, on the two primeval principles",
     url := "https://archive.org/download/cu31924023157104/cu31924023157104_djvu.txt",
-    claim := "Haug reads the hymn as a philosophical answer to the problem of evil: 2 primeval causes, called twins and joined from the beginning, both belong to Ahura Mazda. In the Gathas, he argues, the hurtful spirit is not a separate being opposed to God.",
+    claim := "Haug reads the hymn as a philosophical answer to the problem of evil: 2 primeval causes, called twins and joined from the beginning, both belong to Ahura Mazda. He draws from Yasna 19:9, which is outside the Gathas, that the hurtful spirit is not a being of its own, and adds that the Gathas never show it as the standing enemy of God.",
     rules := [], check := .open },
   { id := "western-philology-moulton-good-and-evil-coeternal", verses := [⟨0, 30, 3⟩, ⟨0, 30, 4⟩], school := 2,
     scholar := "James Hope Moulton", work := "Early Zoroastrianism (Hibbert Lectures), Williams and Norgate, London, 1913", locator := "Lecture IV, Zarathushtra's doctrine of evil, pp. 132-133",
@@ -51,7 +51,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 3 schools is present. -/
 theorem topic_ok : topic.ok canon 3 = true := by decide +kernel
 

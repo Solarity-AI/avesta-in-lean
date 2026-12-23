@@ -41,7 +41,7 @@ def readings : List Reading := [
 
 def tensions : List Tension := [
   ⟨"purity-rite-or-ethics", 4, 5, "Darmesteter explains the purity in the quoted line as rites of cleansing, while Moulton sees ritual purity give way to an ethical sense.", [], .open⟩,
-  ⟨"purity-strict-or-simple", 0, 2, "The Shayast-ne-shayast sets very heavy guilt on contact with dead matter, while Modi asks for the simple first idea and warns of extremes.", [], .open⟩]
+  ⟨"purity-strict-or-simple", 0, 2, "The Shayast-ne-shayast sets very heavy guilt on contact with dead matter, while Modi describes a simple first idea and warns of extremes.", [], .open⟩]
 
 def topic : Topic where
   id := "purity"
@@ -51,7 +51,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 3 schools is present. -/
 theorem topic_ok : topic.ok canon 3 = true := by decide +kernel
 
